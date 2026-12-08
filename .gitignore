@@ -23,3 +23,8 @@ __pycache__/
 *.log
 .env
 .env.*
+
+# 本地引导的依赖与产物（不入库；字体保留于 .fonts/ 供界面渲染）
+.pylibs/
+.bootstrap/
+output/
